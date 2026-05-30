@@ -147,3 +147,221 @@
     font-size: 1.05rem;
   }
 }
+
+/* ── Twitter Source Attribution ──────────────────────────────────────────── */
+.sourceAttribution {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  background: rgba(29, 155, 240, 0.08);
+  border: 1px solid rgba(29, 155, 240, 0.2);
+  border-radius: 20px;
+  padding: 0.4rem 1rem;
+  display: inline-flex;
+  margin: 1rem auto 0;
+}
+
+.sourceIcon {
+  font-size: 1rem;
+}
+
+.sourceLink {
+  color: #1d9bf0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.sourceLink:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* ── Amazon Affiliate Box ─────────────────────────────────────────────────── */
+.affiliateBox {
+  max-width: 750px;
+  margin: 3rem auto;
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.08), rgba(245, 158, 11, 0.05));
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.affiliateContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.affiliateInfo {
+  flex: 1;
+}
+
+.affiliateBrand {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #f59e0b;
+  margin-bottom: 0.3rem;
+}
+
+.affiliateTitle {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.affiliateBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #000;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.affiliateBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+}
+
+.affiliateDisclaimer {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin: 0.8rem 0 0;
+  opacity: 0.7;
+}
+
+/* ── FAQ Section ──────────────────────────────────────────────────────────── */
+.faqSection {
+  max-width: 750px;
+  margin: 3rem auto;
+}
+
+.faqTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.faqItem {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.faqItem:hover {
+  border-color: var(--accent-color);
+}
+
+.faqItem[open] {
+  border-color: var(--accent-color);
+}
+
+.faqQuestion {
+  padding: 1rem 1.2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+}
+
+.faqQuestion::-webkit-details-marker {
+  display: none;
+}
+
+.faqQuestion::after {
+  content: '+';
+  font-size: 1.4rem;
+  color: var(--accent-color);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.faqItem[open] .faqQuestion::after {
+  transform: rotate(45deg);
+}
+
+.faqAnswer {
+  padding: 0 1.2rem 1.2rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin: 0;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
+
+/* ── Content richtext overrides ──────────────────────────────────────────── */
+.content blockquote {
+  border-left: 4px solid var(--accent-color);
+  padding: 0.8rem 1.2rem;
+  margin: 1.5rem 0;
+  background: rgba(59, 130, 246, 0.05);
+  border-radius: 0 8px 8px 0;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.content a {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+.content img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin: 1.5rem 0;
+}
+
+.content code {
+  background: var(--card-bg);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Courier New', monospace;
+}
+
+.content pre {
+  background: var(--card-bg);
+  padding: 1.2rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
+/* Article wrapper */
+.article {
+  padding-bottom: 4rem;
+}
+
