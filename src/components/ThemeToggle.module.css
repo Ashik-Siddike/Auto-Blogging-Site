@@ -1,0 +1,21 @@
+.themeToggle {
+  display: flex;
+  align-items: center;
+}
+
+.select {
+  padding: 0.5rem;
+  border-radius: 8px;
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.select:hover {
+  border-color: var(--accent-color);
+}
