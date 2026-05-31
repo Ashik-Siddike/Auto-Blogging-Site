@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import { useTheme } from '@/components/ThemeProvider';
 
 export default function AdminSettings() {
-  const { theme, toggleTheme } = useTheme();
+  const { theme, changeTheme } = useTheme();
   const [siteName, setSiteName] = useState('Premium Blog');
   const [saved, setSaved] = useState(false);
 
@@ -35,19 +35,19 @@ export default function AdminSettings() {
           </p>
           <div style={{ display: 'flex', gap: '1rem' }}>
             <button 
-              onClick={() => toggleTheme('light')}
+              onClick={() => changeTheme('light')}
               style={{ padding: '0.8rem 1.5rem', borderRadius: '8px', cursor: 'pointer', border: theme === 'light' ? '2px solid var(--primary-color)' : '1px solid var(--border-color)', background: '#ffffff', color: '#111827' }}
             >
               Light
             </button>
             <button 
-              onClick={() => toggleTheme('dark')}
+              onClick={() => changeTheme('dark')}
               style={{ padding: '0.8rem 1.5rem', borderRadius: '8px', cursor: 'pointer', border: theme === 'dark' ? '2px solid var(--primary-color)' : '1px solid var(--border-color)', background: '#111827', color: '#ffffff' }}
             >
               Dark
             </button>
             <button 
-              onClick={() => toggleTheme('glass')}
+              onClick={() => changeTheme('glass')}
               style={{ padding: '0.8rem 1.5rem', borderRadius: '8px', cursor: 'pointer', border: theme === 'glass' ? '2px solid var(--primary-color)' : '1px solid var(--border-color)', background: 'linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.0))', color: 'inherit', backdropFilter: 'blur(10px)' }}
             >
               Glassmorphism

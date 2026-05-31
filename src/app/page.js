@@ -15,8 +15,9 @@ export default async function Home() {
   let postsData = posts;
 
   if (error) {
-    console.log('Note: Supabase "blogs" table not found or RLS restricted. Showing placeholder data.');
+    console.error('Note: Supabase "blogs" table not found or RLS restricted. Error detail:', error);
     // Provide placeholder data for UI demonstration
+
     postsData = [
       {
         id: '1',
